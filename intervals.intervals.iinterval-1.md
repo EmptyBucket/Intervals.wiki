@@ -54,7 +54,7 @@ public abstract IntervalInclusion Inclusion { get; }
 
 #### Property Value
 
-[IntervalInclusion](intervals.intervals.intervalinclusion)<br>
+[IntervalInclusion](./intervals.intervals.intervalinclusion)<br>
 
 ## Methods
 

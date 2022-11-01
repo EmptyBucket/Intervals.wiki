@@ -16,7 +16,7 @@ public struct Point<T>
 
 `T`<br>
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ValueType](https://docs.microsoft.com/en-us/dotnet/api/system.valuetype) → [Point&lt;T&gt;](intervals.points.point-1)<br>
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ValueType](https://docs.microsoft.com/en-us/dotnet/api/system.valuetype) → [Point&lt;T&gt;](./intervals.points.point-1)<br>
 Implements IEquatable&lt;Point&lt;T&gt;&gt;
 
 ## Properties
@@ -39,7 +39,7 @@ public Inclusion Inclusion { get; set; }
 
 #### Property Value
 
-[Inclusion](intervals.points.inclusion)<br>
+[Inclusion](./intervals.points.inclusion)<br>
 
 ## Constructors
 
@@ -55,7 +55,7 @@ Point(T Value, Inclusion Inclusion)
 
 `Value` T<br>
 
-`Inclusion` [Inclusion](intervals.points.inclusion)<br>
+`Inclusion` [Inclusion](./intervals.points.inclusion)<br>
 
 ## Methods
 
@@ -103,7 +103,7 @@ bool Equals(Point<T> other)
 
 #### Parameters
 
-`other` [Point&lt;T&gt;](intervals.points.point-1)<br>
+`other` [Point&lt;T&gt;](./intervals.points.point-1)<br>
 
 #### Returns
 
@@ -119,7 +119,7 @@ void Deconstruct(T& Value, Inclusion& Inclusion)
 
 `Value` T&<br>
 
-`Inclusion` [Inclusion&](intervals.points.inclusion&)<br>
+`Inclusion` [Inclusion&](./intervals.points.inclusion&)<br>
 
 ---
 

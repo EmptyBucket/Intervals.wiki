@@ -10,7 +10,7 @@ Namespace: Intervals.Points
 public static class EndpointLocationExtensions
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [EndpointLocationExtensions](intervals.points.endpointlocationextensions)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [EndpointLocationExtensions](./intervals.points.endpointlocationextensions)
 
 ## Methods
 
@@ -24,11 +24,11 @@ public static EndpointLocation Invert(EndpointLocation location)
 
 #### Parameters
 
-`location` [EndpointLocation](intervals.points.endpointlocation)<br>
+`location` [EndpointLocation](./intervals.points.endpointlocation)<br>
 
 #### Returns
 
-[EndpointLocation](intervals.points.endpointlocation)<br>
+[EndpointLocation](./intervals.points.endpointlocation)<br>
 
 ---
 

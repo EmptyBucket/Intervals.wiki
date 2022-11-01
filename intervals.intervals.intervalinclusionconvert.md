@@ -10,7 +10,7 @@ Namespace: Intervals.Intervals
 public static class IntervalInclusionConvert
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [IntervalInclusionConvert](intervals.intervals.intervalinclusionconvert)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [IntervalInclusionConvert](./intervals.intervals.intervalinclusionconvert)
 
 ## Methods
 
@@ -24,13 +24,13 @@ public static IntervalInclusion FromInclusions(Inclusion leftInclusion, Inclusio
 
 #### Parameters
 
-`leftInclusion` [Inclusion](intervals.points.inclusion)<br>
+`leftInclusion` [Inclusion](./intervals.points.inclusion)<br>
 
-`rightInclusion` [Inclusion](intervals.points.inclusion)<br>
+`rightInclusion` [Inclusion](./intervals.points.inclusion)<br>
 
 #### Returns
 
-[IntervalInclusion](intervals.intervals.intervalinclusion)<br>
+[IntervalInclusion](./intervals.intervals.intervalinclusion)<br>
 
 ### **ToInclusions(IntervalInclusion)**
 
@@ -42,7 +42,7 @@ public static ValueTuple<Inclusion, Inclusion> ToInclusions(IntervalInclusion in
 
 #### Parameters
 
-`intervalInclusion` [IntervalInclusion](intervals.intervals.intervalinclusion)<br>
+`intervalInclusion` [IntervalInclusion](./intervals.intervals.intervalinclusion)<br>
 
 #### Returns
 

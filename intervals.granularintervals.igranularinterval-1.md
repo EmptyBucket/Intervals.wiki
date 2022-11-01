@@ -35,7 +35,7 @@ IGranularInterval<T> Move(int granulesCount)
 
 #### Returns
 
-[IGranularInterval&lt;T&gt;](intervals.granularintervals.igranularinterval-1)<br>
+[IGranularInterval&lt;T&gt;](./intervals.granularintervals.igranularinterval-1)<br>
 
 ### **ExpandLeft(Int32)**
 
@@ -51,7 +51,7 @@ IGranularInterval<T> ExpandLeft(int granulesCount)
 
 #### Returns
 
-[IGranularInterval&lt;T&gt;](intervals.granularintervals.igranularinterval-1)<br>
+[IGranularInterval&lt;T&gt;](./intervals.granularintervals.igranularinterval-1)<br>
 
 ### **ExpandRight(Int32)**
 
@@ -67,7 +67,7 @@ IGranularInterval<T> ExpandRight(int granulesCount)
 
 #### Returns
 
-[IGranularInterval&lt;T&gt;](intervals.granularintervals.igranularinterval-1)<br>
+[IGranularInterval&lt;T&gt;](./intervals.granularintervals.igranularinterval-1)<br>
 
 ---
 

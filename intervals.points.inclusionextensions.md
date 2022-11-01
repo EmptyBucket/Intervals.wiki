@@ -10,7 +10,7 @@ Namespace: Intervals.Points
 public static class InclusionExtensions
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [InclusionExtensions](intervals.points.inclusionextensions)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [InclusionExtensions](./intervals.points.inclusionextensions)
 
 ## Methods
 
@@ -24,11 +24,11 @@ public static Inclusion Invert(Inclusion inclusion)
 
 #### Parameters
 
-`inclusion` [Inclusion](intervals.points.inclusion)<br>
+`inclusion` [Inclusion](./intervals.points.inclusion)<br>
 
 #### Returns
 
-[Inclusion](intervals.points.inclusion)<br>
+[Inclusion](./intervals.points.inclusion)<br>
 
 ---
 

@@ -10,7 +10,7 @@ Namespace: Intervals.Utils
 public static class DateTimeExtensions
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [DateTimeExtensions](intervals.utils.datetimeextensions)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [DateTimeExtensions](./intervals.utils.datetimeextensions)
 
 ## Methods
 

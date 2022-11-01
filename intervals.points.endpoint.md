@@ -10,7 +10,7 @@ Namespace: Intervals.Points
 public static class Endpoint
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Endpoint](intervals.points.endpoint)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Endpoint](./intervals.points.endpoint)
 
 ## Methods
 

@@ -10,7 +10,7 @@ Namespace: Intervals.Points
 public static class PointExtensions
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [PointExtensions](intervals.points.pointextensions)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [PointExtensions](./intervals.points.pointextensions)
 
 ## Methods
 
