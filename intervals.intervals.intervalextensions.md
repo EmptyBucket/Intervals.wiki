@@ -124,6 +124,26 @@ public static bool IsInclude<T>(IEnumerable<IInterval<T>> left, IEnumerable<IInt
 
 [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
 
+### **Combine&lt;T&gt;(IEnumerable&lt;IInterval&lt;T&gt;&gt;)**
+
+Returns the union of the specified  intervals
+
+```csharp
+public static IEnumerable<IInterval<T>> Combine<T>(IEnumerable<IInterval<T>> enumerable)
+```
+
+#### Type Parameters
+
+`T`<br>
+
+#### Parameters
+
+`enumerable` IEnumerable&lt;IInterval&lt;T&gt;&gt;<br>
+
+#### Returns
+
+IEnumerable&lt;IInterval&lt;T&gt;&gt;<br>
+
 ### **Combine&lt;T&gt;(IEnumerable&lt;IInterval&lt;T&gt;&gt;, IEnumerable&lt;IInterval&lt;T&gt;&gt;)**
 
 Returns the union of the specified  and  intervals
@@ -141,6 +161,26 @@ public static IEnumerable<IInterval<T>> Combine<T>(IEnumerable<IInterval<T>> lef
 `left` IEnumerable&lt;IInterval&lt;T&gt;&gt;<br>
 
 `right` IEnumerable&lt;IInterval&lt;T&gt;&gt;<br>
+
+#### Returns
+
+IEnumerable&lt;IInterval&lt;T&gt;&gt;<br>
+
+### **Overlap&lt;T&gt;(IEnumerable&lt;IInterval&lt;T&gt;&gt;)**
+
+Returns the intersection of the specified  intervals
+
+```csharp
+public static IEnumerable<IInterval<T>> Overlap<T>(IEnumerable<IInterval<T>> enumerable)
+```
+
+#### Type Parameters
+
+`T`<br>
+
+#### Parameters
+
+`enumerable` IEnumerable&lt;IInterval&lt;T&gt;&gt;<br>
 
 #### Returns
 
@@ -185,6 +225,26 @@ public static IEnumerable<IInterval<T>> Subtract<T>(IEnumerable<IInterval<T>> le
 `left` IEnumerable&lt;IInterval&lt;T&gt;&gt;<br>
 
 `right` IEnumerable&lt;IInterval&lt;T&gt;&gt;<br>
+
+#### Returns
+
+IEnumerable&lt;IInterval&lt;T&gt;&gt;<br>
+
+### **SymmetricDifference&lt;T&gt;(IEnumerable&lt;IInterval&lt;T&gt;&gt;)**
+
+Returns the symmetric difference between the specified  intervals
+
+```csharp
+public static IEnumerable<IInterval<T>> SymmetricDifference<T>(IEnumerable<IInterval<T>> enumerable)
+```
+
+#### Type Parameters
+
+`T`<br>
+
+#### Parameters
+
+`enumerable` IEnumerable&lt;IInterval&lt;T&gt;&gt;<br>
 
 #### Returns
 
