@@ -19,8 +19,8 @@ Implements [IComparable](https://docs.microsoft.com/en-us/dotnet/api/system.icom
 
 | Name | Value | Description |
 | --- | --: | --- |
-| Excluded | 0 |  |
-| Included | 1 |  |
+| Excluded | 0 | Excluded |
+| Included | 1 | Included |
 
 ---
 

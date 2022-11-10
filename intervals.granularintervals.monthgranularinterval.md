@@ -9,7 +9,7 @@ Namespace: Intervals.GranularIntervals
 Represents an granular interval instance where the granule size is determined by the number of months in the interval
 
 ```csharp
-public class MonthGranularInterval : Intervals.Intervals.Interval`1[[System.DateTime, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Intervals.Intervals.IInterval`1[[System.DateTime, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.IComparable`1[[Intervals.Intervals.IInterval`1[[System.DateTime, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Intervals, Version=1.2.1.0, Culture=neutral, PublicKeyToken=null]], System.IEquatable`1[[Intervals.Intervals.IInterval`1[[System.DateTime, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Intervals, Version=1.2.1.0, Culture=neutral, PublicKeyToken=null]], System.Collections.Generic.IEnumerable`1[[Intervals.Intervals.IInterval`1[[System.DateTime, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Intervals, Version=1.2.1.0, Culture=neutral, PublicKeyToken=null]], System.Collections.IEnumerable, IGranularInterval`1
+public class MonthGranularInterval : Intervals.Intervals.Interval`1[[System.DateTime, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Intervals.Intervals.IInterval`1[[System.DateTime, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.IComparable`1[[Intervals.Intervals.IInterval`1[[System.DateTime, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Intervals, Version=1.3.0.0, Culture=neutral, PublicKeyToken=null]], System.IEquatable`1[[Intervals.Intervals.IInterval`1[[System.DateTime, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Intervals, Version=1.3.0.0, Culture=neutral, PublicKeyToken=null]], System.Collections.Generic.IEnumerable`1[[Intervals.Intervals.IInterval`1[[System.DateTime, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Intervals, Version=1.3.0.0, Culture=neutral, PublicKeyToken=null]], System.Collections.IEnumerable, IGranularInterval`1
 ```
 
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Interval&lt;DateTime&gt;](./intervals.intervals.interval-1) → [MonthGranularInterval](./intervals.granularintervals.monthgranularinterval)<br>
@@ -57,6 +57,9 @@ public IntervalInclusion Inclusion { get; }
 
 ### **MonthGranularInterval(Point&lt;DateTime&gt;, Point&lt;DateTime&gt;)**
 
+Initializes a new instance of the [MonthGranularInterval](./intervals.granularintervals.monthgranularinterval)
+ with specified  and
+
 ```csharp
 public MonthGranularInterval(Point<DateTime> leftPoint, Point<DateTime> rightPoint)
 ```
@@ -68,6 +71,9 @@ public MonthGranularInterval(Point<DateTime> leftPoint, Point<DateTime> rightPoi
 `rightPoint` [Point&lt;DateTime&gt;](./intervals.points.point-1)<br>
 
 ### **MonthGranularInterval(DateTime, DateTime, IntervalInclusion)**
+
+Initializes a new instance of the [MonthGranularInterval](./intervals.granularintervals.monthgranularinterval)
+ with specified ,  and
 
 ```csharp
 public MonthGranularInterval(DateTime leftValue, DateTime rightValue, IntervalInclusion inclusion)

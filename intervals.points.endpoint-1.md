@@ -71,7 +71,8 @@ Endpoint(T Value, Inclusion Inclusion, EndpointLocation Location)
 
 ### **Endpoint(Point&lt;T&gt;, EndpointLocation)**
 
-Returns endpoint with specified  and
+Initializes a new instance of the [Endpoint](./intervals.points.endpoint)
+ with specified  and
 
 ```csharp
 Endpoint(Point<T> point, EndpointLocation location)
@@ -86,6 +87,8 @@ Endpoint(Point<T> point, EndpointLocation location)
 ## Methods
 
 ### **Deconstruct(Point`1&, EndpointLocation&)**
+
+Deconstructs instance into the specified  and
 
 ```csharp
 void Deconstruct(Point`1& point, EndpointLocation& location)

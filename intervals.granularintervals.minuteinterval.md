@@ -9,15 +9,17 @@ Namespace: Intervals.GranularIntervals
 Represents an minute interval instance where the granule size is equal to a minute
 
 ```csharp
-public class MinuteInterval : GranularInterval, Intervals.Intervals.IInterval`1[[System.DateTime, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.IComparable`1[[Intervals.Intervals.IInterval`1[[System.DateTime, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Intervals, Version=1.2.1.0, Culture=neutral, PublicKeyToken=null]], System.IEquatable`1[[Intervals.Intervals.IInterval`1[[System.DateTime, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Intervals, Version=1.2.1.0, Culture=neutral, PublicKeyToken=null]], System.Collections.Generic.IEnumerable`1[[Intervals.Intervals.IInterval`1[[System.DateTime, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Intervals, Version=1.2.1.0, Culture=neutral, PublicKeyToken=null]], System.Collections.IEnumerable, IGranularInterval`1
+public class MinuteInterval : TimeGranularInterval, Intervals.Intervals.IInterval`1[[System.DateTime, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], System.IComparable`1[[Intervals.Intervals.IInterval`1[[System.DateTime, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Intervals, Version=1.3.0.0, Culture=neutral, PublicKeyToken=null]], System.IEquatable`1[[Intervals.Intervals.IInterval`1[[System.DateTime, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Intervals, Version=1.3.0.0, Culture=neutral, PublicKeyToken=null]], System.Collections.Generic.IEnumerable`1[[Intervals.Intervals.IInterval`1[[System.DateTime, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Intervals, Version=1.3.0.0, Culture=neutral, PublicKeyToken=null]], System.Collections.IEnumerable, IGranularInterval`1
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Interval&lt;DateTime&gt;](./intervals.intervals.interval-1) → [GranularInterval](./intervals.granularintervals.granularinterval) → [MinuteInterval](./intervals.granularintervals.minuteinterval)<br>
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Interval&lt;DateTime&gt;](./intervals.intervals.interval-1) → [TimeGranularInterval](./intervals.granularintervals.timegranularinterval) → [MinuteInterval](./intervals.granularintervals.minuteinterval)<br>
 Implements [IInterval&lt;DateTime&gt;](./intervals.intervals.iinterval-1), [IComparable&lt;IInterval&lt;DateTime&gt;&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.icomparable-1), [IEquatable&lt;IInterval&lt;DateTime&gt;&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.iequatable-1), [IEnumerable&lt;IInterval&lt;DateTime&gt;&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.ienumerable-1), [IEnumerable](https://docs.microsoft.com/en-us/dotnet/api/system.collections.ienumerable), [IGranularInterval&lt;DateTime&gt;](./intervals.granularintervals.igranularinterval-1)
 
 ## Properties
 
 ### **Year**
+
+Year
 
 ```csharp
 public int Year { get; }
@@ -29,6 +31,8 @@ public int Year { get; }
 
 ### **Month**
 
+Month
+
 ```csharp
 public int Month { get; }
 ```
@@ -38,6 +42,8 @@ public int Month { get; }
 [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
 
 ### **Day**
+
+Day
 
 ```csharp
 public int Day { get; }
@@ -49,6 +55,8 @@ public int Day { get; }
 
 ### **Hour**
 
+Hour
+
 ```csharp
 public int Hour { get; }
 ```
@@ -58,6 +66,8 @@ public int Hour { get; }
 [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
 
 ### **Minute**
+
+Minute
 
 ```csharp
 public int Minute { get; }
@@ -106,6 +116,10 @@ public IntervalInclusion Inclusion { get; }
 ## Constructors
 
 ### **MinuteInterval(Int32, Int32, Int32, Int32, Int32, DateTimeKind)**
+
+Initializes a new instance of the [HourInterval](./intervals.granularintervals.hourinterval)
+ with specified , , ,
+ ,  and
 
 ```csharp
 public MinuteInterval(int year, int month, int day, int hour, int minute, DateTimeKind kind)

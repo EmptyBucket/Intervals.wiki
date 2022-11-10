@@ -19,7 +19,7 @@ Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) 
 Returns the smallest interval aligned to  that is greater than or equal to the specified
 
 ```csharp
-public static IInterval<DateTime> Ceiling(IInterval<DateTime> interval, TimeSpan granuleSize)
+public static IGranularInterval<DateTime> Ceiling(IInterval<DateTime> interval, TimeSpan granuleSize)
 ```
 
 #### Parameters
@@ -30,14 +30,14 @@ public static IInterval<DateTime> Ceiling(IInterval<DateTime> interval, TimeSpan
 
 #### Returns
 
-[IInterval&lt;DateTime&gt;](./intervals.intervals.iinterval-1)<br>
+[IGranularInterval&lt;DateTime&gt;](./intervals.granularintervals.igranularinterval-1)<br>
 
 ### **CeilingToMonth(IInterval&lt;DateTime&gt;)**
 
 Returns the smallest interval aligned to month that is greater than or equal to the specified
 
 ```csharp
-public static IInterval<DateTime> CeilingToMonth(IInterval<DateTime> interval)
+public static IGranularInterval<DateTime> CeilingToMonth(IInterval<DateTime> interval)
 ```
 
 #### Parameters
@@ -46,14 +46,14 @@ public static IInterval<DateTime> CeilingToMonth(IInterval<DateTime> interval)
 
 #### Returns
 
-[IInterval&lt;DateTime&gt;](./intervals.intervals.iinterval-1)<br>
+[IGranularInterval&lt;DateTime&gt;](./intervals.granularintervals.igranularinterval-1)<br>
 
 ### **CeilingToQuarter(IInterval&lt;DateTime&gt;)**
 
 Returns the smallest interval aligned to quarter that is greater than or equal to the specified
 
 ```csharp
-public static IInterval<DateTime> CeilingToQuarter(IInterval<DateTime> interval)
+public static IGranularInterval<DateTime> CeilingToQuarter(IInterval<DateTime> interval)
 ```
 
 #### Parameters
@@ -62,14 +62,14 @@ public static IInterval<DateTime> CeilingToQuarter(IInterval<DateTime> interval)
 
 #### Returns
 
-[IInterval&lt;DateTime&gt;](./intervals.intervals.iinterval-1)<br>
+[IGranularInterval&lt;DateTime&gt;](./intervals.granularintervals.igranularinterval-1)<br>
 
 ### **CeilingToHalfYear(IInterval&lt;DateTime&gt;)**
 
 Returns the smallest interval aligned to half-year that is greater than or equal to the specified
 
 ```csharp
-public static IInterval<DateTime> CeilingToHalfYear(IInterval<DateTime> interval)
+public static IGranularInterval<DateTime> CeilingToHalfYear(IInterval<DateTime> interval)
 ```
 
 #### Parameters
@@ -78,7 +78,7 @@ public static IInterval<DateTime> CeilingToHalfYear(IInterval<DateTime> interval
 
 #### Returns
 
-[IInterval&lt;DateTime&gt;](./intervals.intervals.iinterval-1)<br>
+[IGranularInterval&lt;DateTime&gt;](./intervals.granularintervals.igranularinterval-1)<br>
 
 ### **IsOverlap&lt;T&gt;(IEnumerable&lt;IInterval&lt;T&gt;&gt;, IEnumerable&lt;IInterval&lt;T&gt;&gt;)**
 
@@ -352,14 +352,13 @@ public static IGranularInterval<DateTime> RoundToHalfYear(IInterval<DateTime> in
 
 [IGranularInterval&lt;DateTime&gt;](./intervals.granularintervals.igranularinterval-1)<br>
 
-### **Split(IInterval&lt;DateTime&gt;, TimeSpan, Boolean)**
+### **Split(IInterval&lt;DateTime&gt;, TimeSpan)**
 
 Splits the interval into sub-intervals of  length and
- the rest, which was less than  in length,
- if  is false, otherwise removes it
+ the rest, which was less than  in length
 
 ```csharp
-public static IEnumerable<IInterval<DateTime>> Split(IInterval<DateTime> interval, TimeSpan granuleSize, bool removeIncomplete)
+public static IEnumerable<IGranularInterval<DateTime>> Split(IInterval<DateTime> interval, TimeSpan granuleSize)
 ```
 
 #### Parameters
@@ -368,20 +367,17 @@ public static IEnumerable<IInterval<DateTime>> Split(IInterval<DateTime> interva
 
 `granuleSize` [TimeSpan](https://docs.microsoft.com/en-us/dotnet/api/system.timespan)<br>
 
-`removeIncomplete` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
-
 #### Returns
 
-[IEnumerable&lt;IInterval&lt;DateTime&gt;&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.ienumerable-1)<br>
+[IEnumerable&lt;IGranularInterval&lt;DateTime&gt;&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.ienumerable-1)<br>
 
-### **SplitByMonths(IInterval&lt;DateTime&gt;, Int32, Boolean)**
+### **SplitByMonths(IInterval&lt;DateTime&gt;, Int32)**
 
 Splits the interval into sub-intervals of  length and
- the rest, which was less than  in length,
- if  is false, otherwise removes it
+ the rest, which was less than  in length
 
 ```csharp
-public static IEnumerable<IInterval<DateTime>> SplitByMonths(IInterval<DateTime> interval, int monthsCount, bool removeIncomplete)
+public static IEnumerable<IGranularInterval<DateTime>> SplitByMonths(IInterval<DateTime> interval, int monthsCount)
 ```
 
 #### Parameters
@@ -390,20 +386,17 @@ public static IEnumerable<IInterval<DateTime>> SplitByMonths(IInterval<DateTime>
 
 `monthsCount` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
 
-`removeIncomplete` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
-
 #### Returns
 
-[IEnumerable&lt;IInterval&lt;DateTime&gt;&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.ienumerable-1)<br>
+[IEnumerable&lt;IGranularInterval&lt;DateTime&gt;&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.ienumerable-1)<br>
 
-### **SplitByQuarters(IInterval&lt;DateTime&gt;, Int32, Boolean)**
+### **SplitByQuarters(IInterval&lt;DateTime&gt;, Int32)**
 
 Splits the interval into sub-intervals of  length and
- the rest, which was less than  in length,
- if  is false, otherwise removes it
+ the rest, which was less than  in length
 
 ```csharp
-public static IEnumerable<IInterval<DateTime>> SplitByQuarters(IInterval<DateTime> interval, int quartersCount, bool removeIncomplete)
+public static IEnumerable<IGranularInterval<DateTime>> SplitByQuarters(IInterval<DateTime> interval, int quartersCount)
 ```
 
 #### Parameters
@@ -412,20 +405,17 @@ public static IEnumerable<IInterval<DateTime>> SplitByQuarters(IInterval<DateTim
 
 `quartersCount` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
 
-`removeIncomplete` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
-
 #### Returns
 
-[IEnumerable&lt;IInterval&lt;DateTime&gt;&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.ienumerable-1)<br>
+[IEnumerable&lt;IGranularInterval&lt;DateTime&gt;&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.ienumerable-1)<br>
 
-### **SplitByHalfYears(IInterval&lt;DateTime&gt;, Int32, Boolean)**
+### **SplitByHalfYears(IInterval&lt;DateTime&gt;, Int32)**
 
 Splits the interval into sub-intervals of  length and
- the rest, which was less than  in length,
- if  is false, otherwise removes it
+ the rest, which was less than  in length
 
 ```csharp
-public static IEnumerable<IInterval<DateTime>> SplitByHalfYears(IInterval<DateTime> interval, int halfYearsCount, bool removeIncomplete)
+public static IEnumerable<IGranularInterval<DateTime>> SplitByHalfYears(IInterval<DateTime> interval, int halfYearsCount)
 ```
 
 #### Parameters
@@ -434,11 +424,9 @@ public static IEnumerable<IInterval<DateTime>> SplitByHalfYears(IInterval<DateTi
 
 `halfYearsCount` [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
 
-`removeIncomplete` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
-
 #### Returns
 
-[IEnumerable&lt;IInterval&lt;DateTime&gt;&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.ienumerable-1)<br>
+[IEnumerable&lt;IGranularInterval&lt;DateTime&gt;&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.ienumerable-1)<br>
 
 ---
 

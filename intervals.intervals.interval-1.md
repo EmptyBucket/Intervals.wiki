@@ -61,6 +61,9 @@ public IntervalInclusion Inclusion { get; }
 
 ### **Interval(Point&lt;T&gt;, Point&lt;T&gt;)**
 
+Initializes a new instance of the 
+ with specified  and
+
 ```csharp
 public Interval(Point<T> leftPoint, Point<T> rightPoint)
 ```
@@ -72,6 +75,9 @@ public Interval(Point<T> leftPoint, Point<T> rightPoint)
 `rightPoint` Point&lt;T&gt;<br>
 
 ### **Interval(T, T, IntervalInclusion)**
+
+Initializes a new instance of the 
+ with specified ,  and
 
 ```csharp
 public Interval(T leftValue, T rightValue, IntervalInclusion inclusion)
@@ -89,6 +95,8 @@ public Interval(T leftValue, T rightValue, IntervalInclusion inclusion)
 
 ### **Deconstruct(Point`1&, Point`1&)**
 
+Deconstructs instance into the specified  and
+
 ```csharp
 public void Deconstruct(Point`1& left, Point`1& right)
 ```
@@ -100,6 +108,8 @@ public void Deconstruct(Point`1& left, Point`1& right)
 `right` Point`1&<br>
 
 ### **Deconstruct(T&, T&, IntervalInclusion&)**
+
+Deconstructs instance into the specified ,  and
 
 ```csharp
 public void Deconstruct(T& left, T& right, IntervalInclusion& inclusion)

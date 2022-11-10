@@ -4,8 +4,6 @@
 
 [DayInterval](./intervals.granularintervals.dayinterval)
 
-[GranularInterval](./intervals.granularintervals.granularinterval)
-
 [HalfYearInterval](./intervals.granularintervals.halfyearinterval)
 
 [HourInterval](./intervals.granularintervals.hourinterval)
@@ -18,13 +16,15 @@
 
 [MonthInterval](./intervals.granularintervals.monthinterval)
 
-[PartOfGranularInterval](./intervals.granularintervals.partofgranularinterval)
-
 [PartOfMonthGranularInterval](./intervals.granularintervals.partofmonthgranularinterval)
+
+[PartOfTimeGranularInterval](./intervals.granularintervals.partoftimegranularinterval)
 
 [QuarterInterval](./intervals.granularintervals.quarterinterval)
 
 [SecondInterval](./intervals.granularintervals.secondinterval)
+
+[TimeGranularInterval](./intervals.granularintervals.timegranularinterval)
 
 [YearInterval](./intervals.granularintervals.yearinterval)
 
