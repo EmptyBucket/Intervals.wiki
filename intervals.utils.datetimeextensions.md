@@ -80,6 +80,22 @@ public static DateTime CeilingToHalfYear(DateTime dateTime)
 
 [DateTime](https://docs.microsoft.com/en-us/dotnet/api/system.datetime)<br>
 
+### **CeilingToYear(DateTime)**
+
+Returns the smallest value aligned to year that is greater than or equal to the specified
+
+```csharp
+public static DateTime CeilingToYear(DateTime dateTime)
+```
+
+#### Parameters
+
+`dateTime` [DateTime](https://docs.microsoft.com/en-us/dotnet/api/system.datetime)<br>
+
+#### Returns
+
+[DateTime](https://docs.microsoft.com/en-us/dotnet/api/system.datetime)<br>
+
 ### **GetQuarter(DateTime)**
 
 Returns the quarter number for the specified
@@ -180,6 +196,22 @@ public static DateTime FloorToHalfYear(DateTime dateTime)
 
 [DateTime](https://docs.microsoft.com/en-us/dotnet/api/system.datetime)<br>
 
+### **FloorToYear(DateTime)**
+
+Returns the largest value aligned to year that is less than or equal to the specified
+
+```csharp
+public static DateTime FloorToYear(DateTime dateTime)
+```
+
+#### Parameters
+
+`dateTime` [DateTime](https://docs.microsoft.com/en-us/dotnet/api/system.datetime)<br>
+
+#### Returns
+
+[DateTime](https://docs.microsoft.com/en-us/dotnet/api/system.datetime)<br>
+
 ### **Round(DateTime, TimeSpan, MidpointRounding)**
 
 Rounds a  to a value aligned to , and uses the specified rounding convention for midpoint values.
@@ -242,6 +274,24 @@ Rounds a  to a value aligned to half-year, and uses the specified rounding conve
 
 ```csharp
 public static DateTime RoundToHalfYear(DateTime dateTime, MidpointRounding midpointRounding)
+```
+
+#### Parameters
+
+`dateTime` [DateTime](https://docs.microsoft.com/en-us/dotnet/api/system.datetime)<br>
+
+`midpointRounding` [MidpointRounding](https://docs.microsoft.com/en-us/dotnet/api/system.midpointrounding)<br>
+
+#### Returns
+
+[DateTime](https://docs.microsoft.com/en-us/dotnet/api/system.datetime)<br>
+
+### **RoundToYear(DateTime, MidpointRounding)**
+
+Rounds a  to a value aligned to year, and uses the specified rounding convention for midpoint values.
+
+```csharp
+public static DateTime RoundToYear(DateTime dateTime, MidpointRounding midpointRounding)
 ```
 
 #### Parameters

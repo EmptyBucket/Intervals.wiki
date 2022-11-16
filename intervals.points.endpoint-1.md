@@ -23,6 +23,8 @@ Implements IComparable&lt;Endpoint&lt;T&gt;&gt;, IEquatable&lt;Endpoint&lt;T&gt;
 
 ### **Value**
 
+
+
 ```csharp
 public T Value { get; set; }
 ```
@@ -33,6 +35,8 @@ T<br>
 
 ### **Inclusion**
 
+
+
 ```csharp
 public Inclusion Inclusion { get; set; }
 ```
@@ -42,6 +46,8 @@ public Inclusion Inclusion { get; set; }
 [Inclusion](./intervals.points.inclusion)<br>
 
 ### **Location**
+
+
 
 ```csharp
 public EndpointLocation Location { get; set; }

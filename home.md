@@ -4,11 +4,11 @@
 
 [DayInterval](./intervals.granularintervals.dayinterval)
 
+[GranularInterval&lt;T&gt;](./intervals.granularintervals.granularinterval-1)
+
 [HalfYearInterval](./intervals.granularintervals.halfyearinterval)
 
 [HourInterval](./intervals.granularintervals.hourinterval)
-
-[IGranularInterval&lt;T&gt;](./intervals.granularintervals.igranularinterval-1)
 
 [MinuteInterval](./intervals.granularintervals.minuteinterval)
 
@@ -29,8 +29,6 @@
 [YearInterval](./intervals.granularintervals.yearinterval)
 
 ## Intervals.Intervals
-
-[IInterval&lt;T&gt;](./intervals.intervals.iinterval-1)
 
 [Interval&lt;T&gt;](./intervals.intervals.interval-1)
 

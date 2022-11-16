@@ -23,6 +23,8 @@ Implements IEquatable&lt;Point&lt;T&gt;&gt;
 
 ### **Value**
 
+
+
 ```csharp
 public T Value { get; set; }
 ```
@@ -32,6 +34,8 @@ public T Value { get; set; }
 T<br>
 
 ### **Inclusion**
+
+
 
 ```csharp
 public Inclusion Inclusion { get; set; }

@@ -9,7 +9,7 @@ Namespace: Intervals.Intervals
 Represents an interval instance
 
 ```csharp
-public class Interval<T> : IInterval`1, , , , System.Collections.IEnumerable
+public class Interval<T> : , 
 ```
 
 #### Type Parameters
@@ -17,7 +17,7 @@ public class Interval<T> : IInterval`1, , , , System.Collections.IEnumerable
 `T`<br>
 
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Interval&lt;T&gt;](./intervals.intervals.interval-1)<br>
-Implements IInterval&lt;T&gt;, IComparable&lt;IInterval&lt;T&gt;&gt;, IEquatable&lt;IInterval&lt;T&gt;&gt;, IEnumerable&lt;IInterval&lt;T&gt;&gt;, [IEnumerable](https://docs.microsoft.com/en-us/dotnet/api/system.collections.ienumerable)
+Implements IComparable&lt;Interval&lt;T&gt;&gt;, IEquatable&lt;Interval&lt;T&gt;&gt;
 
 ## Properties
 
@@ -135,38 +135,38 @@ public bool IsEmpty()
 
 [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
 
-### **Equals(IInterval&lt;T&gt;)**
-
-Returns a value indicating whether this instance is equal to a specified  value
-
-```csharp
-public bool Equals(IInterval<T> other)
-```
-
-#### Parameters
-
-`other` IInterval&lt;T&gt;<br>
-
-#### Returns
-
-[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
-
-### **CompareTo(IInterval&lt;T&gt;)**
+### **CompareTo(Interval&lt;T&gt;)**
 
 Compares this instance to a specified  and returns an indication of their relative values
  First, the instances are compared on the left endpoints, then, if they are equal, on the right
 
 ```csharp
-public int CompareTo(IInterval<T> other)
+public int CompareTo(Interval<T> other)
 ```
 
 #### Parameters
 
-`other` IInterval&lt;T&gt;<br>
+`other` [Interval&lt;T&gt;](./intervals.intervals.interval-1)<br>
 
 #### Returns
 
 [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+
+### **Equals(Interval&lt;T&gt;)**
+
+Returns a value indicating whether this instance is equal to a specified  value
+
+```csharp
+public bool Equals(Interval<T> other)
+```
+
+#### Parameters
+
+`other` [Interval&lt;T&gt;](./intervals.intervals.interval-1)<br>
+
+#### Returns
+
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
 
 ### **GetHashCode()**
 
@@ -177,16 +177,6 @@ public int GetHashCode()
 #### Returns
 
 [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
-
-### **GetEnumerator()**
-
-```csharp
-public IEnumerator<IInterval<T>> GetEnumerator()
-```
-
-#### Returns
-
-IEnumerator&lt;IInterval&lt;T&gt;&gt;<br>
 
 ### **ToString()**
 
@@ -199,6 +189,44 @@ public string ToString()
 #### Returns
 
 [String](https://docs.microsoft.com/en-us/dotnet/api/system.string)<br>
+
+### **PrintMembers(StringBuilder)**
+
+```csharp
+protected bool PrintMembers(StringBuilder builder)
+```
+
+#### Parameters
+
+`builder` [StringBuilder](https://docs.microsoft.com/en-us/dotnet/api/system.text.stringbuilder)<br>
+
+#### Returns
+
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+
+### **Equals(Object)**
+
+```csharp
+public bool Equals(object obj)
+```
+
+#### Parameters
+
+`obj` [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object)<br>
+
+#### Returns
+
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
+
+### **&lt;Clone&gt;$()**
+
+```csharp
+public Interval<T> <Clone>$()
+```
+
+#### Returns
+
+[Interval&lt;T&gt;](./intervals.intervals.interval-1)<br>
 
 ---
 
