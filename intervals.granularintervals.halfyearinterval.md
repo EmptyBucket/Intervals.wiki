@@ -19,6 +19,8 @@ Implements [IComparable&lt;Interval&lt;DateTime&gt;&gt;](https://docs.microsoft.
 
 ### **Year**
 
+Year
+
 ```csharp
 public int Year { get; }
 ```
@@ -28,6 +30,8 @@ public int Year { get; }
 [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
 
 ### **HalfYear**
+
+Half year
 
 ```csharp
 public int HalfYear { get; }

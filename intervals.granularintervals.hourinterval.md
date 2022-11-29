@@ -19,6 +19,8 @@ Implements [IComparable&lt;Interval&lt;DateTime&gt;&gt;](https://docs.microsoft.
 
 ### **Year**
 
+Year
+
 ```csharp
 public int Year { get; }
 ```
@@ -28,6 +30,8 @@ public int Year { get; }
 [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
 
 ### **Month**
+
+Month
 
 ```csharp
 public int Month { get; }
@@ -39,6 +43,8 @@ public int Month { get; }
 
 ### **Day**
 
+Day
+
 ```csharp
 public int Day { get; }
 ```
@@ -48,6 +54,8 @@ public int Day { get; }
 [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
 
 ### **Hour**
+
+Hour
 
 ```csharp
 public int Hour { get; }
