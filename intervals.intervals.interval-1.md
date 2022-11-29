@@ -21,12 +21,48 @@ Implements IComparable&lt;Interval&lt;T&gt;&gt;, IEquatable&lt;Interval&lt;T&gt;
 
 ## Properties
 
+### **LeftValue**
+
+Left value of the interval
+
+```csharp
+public T LeftValue { get; set; }
+```
+
+#### Property Value
+
+T<br>
+
+### **RightValue**
+
+Right value of the interval
+
+```csharp
+public T RightValue { get; set; }
+```
+
+#### Property Value
+
+T<br>
+
+### **Inclusion**
+
+Inclusion of the interval
+
+```csharp
+public IntervalInclusion Inclusion { get; set; }
+```
+
+#### Property Value
+
+[IntervalInclusion](./intervals.intervals.intervalinclusion)<br>
+
 ### **Left**
 
 Left endpoint of the interval
 
 ```csharp
-public Endpoint<T> Left { get; }
+public Endpoint<T> Left { get; private set; }
 ```
 
 #### Property Value
@@ -38,24 +74,12 @@ Endpoint&lt;T&gt;<br>
 Right endpoint of the interval
 
 ```csharp
-public Endpoint<T> Right { get; }
+public Endpoint<T> Right { get; private set; }
 ```
 
 #### Property Value
 
 Endpoint&lt;T&gt;<br>
-
-### **Inclusion**
-
-Inclusion of the interval
-
-```csharp
-public IntervalInclusion Inclusion { get; }
-```
-
-#### Property Value
-
-[IntervalInclusion](./intervals.intervals.intervalinclusion)<br>
 
 ## Constructors
 
@@ -93,19 +117,19 @@ public Interval(T leftValue, T rightValue, IntervalInclusion inclusion)
 
 ## Methods
 
-### **Deconstruct(Point`1&, Point`1&)**
+### **Deconstruct(Endpoint`1&, Endpoint`1&)**
 
 Deconstructs instance into the specified  and
 
 ```csharp
-public void Deconstruct(Point`1& left, Point`1& right)
+public void Deconstruct(Endpoint`1& left, Endpoint`1& right)
 ```
 
 #### Parameters
 
-`left` Point`1&<br>
+`left` Endpoint`1&<br>
 
-`right` Point`1&<br>
+`right` Endpoint`1&<br>
 
 ### **Deconstruct(T&, T&, IntervalInclusion&)**
 

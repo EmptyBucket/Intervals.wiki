@@ -9,7 +9,7 @@ Namespace: Intervals.GranularIntervals
 Represents an year interval instance where the granule size is equal to a year
 
 ```csharp
-public class YearInterval : MonthGranularInterval, System.IComparable`1[[Intervals.Intervals.Interval`1[[System.DateTime, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Intervals, Version=1.4.0.0, Culture=neutral, PublicKeyToken=null]], System.IEquatable`1[[Intervals.Intervals.Interval`1[[System.DateTime, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Intervals, Version=1.4.0.0, Culture=neutral, PublicKeyToken=null]], System.IEquatable`1[[Intervals.GranularIntervals.GranularInterval`1[[System.DateTime, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Intervals, Version=1.4.0.0, Culture=neutral, PublicKeyToken=null]], System.IEquatable`1[[Intervals.GranularIntervals.MonthGranularInterval, Intervals, Version=1.4.0.0, Culture=neutral, PublicKeyToken=null]], System.IEquatable`1[[Intervals.GranularIntervals.YearInterval, Intervals, Version=1.4.0.0, Culture=neutral, PublicKeyToken=null]]
+public class YearInterval : MonthGranularInterval, System.IComparable`1[[Intervals.Intervals.Interval`1[[System.DateTime, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Intervals, Version=1.4.1.0, Culture=neutral, PublicKeyToken=null]], System.IEquatable`1[[Intervals.Intervals.Interval`1[[System.DateTime, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Intervals, Version=1.4.1.0, Culture=neutral, PublicKeyToken=null]], System.IEquatable`1[[Intervals.GranularIntervals.GranularInterval`1[[System.DateTime, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]], Intervals, Version=1.4.1.0, Culture=neutral, PublicKeyToken=null]], System.IEquatable`1[[Intervals.GranularIntervals.MonthGranularInterval, Intervals, Version=1.4.1.0, Culture=neutral, PublicKeyToken=null]], System.IEquatable`1[[Intervals.GranularIntervals.YearInterval, Intervals, Version=1.4.1.0, Culture=neutral, PublicKeyToken=null]]
 ```
 
 Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Interval&lt;DateTime&gt;](./intervals.intervals.interval-1) → [GranularInterval&lt;DateTime&gt;](./intervals.granularintervals.granularinterval-1) → [MonthGranularInterval](./intervals.granularintervals.monthgranularinterval) → [YearInterval](./intervals.granularintervals.yearinterval)<br>
@@ -28,6 +28,42 @@ public int Year { get; }
 #### Property Value
 
 [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
+
+### **LeftValue**
+
+Left value of the interval
+
+```csharp
+public DateTime LeftValue { get; set; }
+```
+
+#### Property Value
+
+[DateTime](https://docs.microsoft.com/en-us/dotnet/api/system.datetime)<br>
+
+### **RightValue**
+
+Right value of the interval
+
+```csharp
+public DateTime RightValue { get; set; }
+```
+
+#### Property Value
+
+[DateTime](https://docs.microsoft.com/en-us/dotnet/api/system.datetime)<br>
+
+### **Inclusion**
+
+Inclusion of the interval
+
+```csharp
+public IntervalInclusion Inclusion { get; set; }
+```
+
+#### Property Value
+
+[IntervalInclusion](./intervals.intervals.intervalinclusion)<br>
 
 ### **Left**
 
@@ -52,18 +88,6 @@ public Endpoint<DateTime> Right { get; }
 #### Property Value
 
 [Endpoint&lt;DateTime&gt;](./intervals.points.endpoint-1)<br>
-
-### **Inclusion**
-
-Inclusion of the interval
-
-```csharp
-public IntervalInclusion Inclusion { get; }
-```
-
-#### Property Value
-
-[IntervalInclusion](./intervals.intervals.intervalinclusion)<br>
 
 ## Constructors
 
